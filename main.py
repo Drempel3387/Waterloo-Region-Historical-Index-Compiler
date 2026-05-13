@@ -121,7 +121,7 @@ def get_text(url) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 def get_image(url) -> pd.DataFrame:
-    df = get_text(url)  # reuse your parser
+    df = get_text(url)  # reuse parser
 
     if df.empty:
         return df
